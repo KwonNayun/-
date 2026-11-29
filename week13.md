@@ -1,38 +1,50 @@
 1. UniProt에서 인슐린 아미노산 서열 찾기.
+   
 -사람(P01308)-
+
 A사슬: 90~110번  GIVEQCCTSICSLYQLENYCN
+
 B사슬: 25~54번  FVNQHLCGSHLVEALYLVCGERGFFYTPKT
 
 -돼지(P01315)-
+
 A사슬: 88~108번  GIVEQCCTSICSLYQLENYCN
+
 B사슬: 25~54번  FVNQHLCGSHLVEALYLVCGERGFFYTPKA
 
 -소(P01317)-
+
 A사슬: 85~105번  GIVEQCCASVCSLYQLENYCN
+
 B사슬: 25~54번  FVNQHLCGSHLVEALYLVCGERGFFYTPKA
 
 2. 사람이 만든 인슐린 의약품 서열
+
 -> DailyMed나 FDA에서 사람 인슐린의 어느 자리를 바꿨는지를 확인한 뒤, 사람 인슐린 서열에 그 변경을 직접 적용
 
 -리스프로-
+
 A사슬은 사람과 동일.  GIVEQCCTSICSLYQLENYCN
-B사슬은 28 프롤린(Pro)과 29 라이신(Lys)의 순서를 맞바꿈. 
-FVNQHLCGSHLVEALYLVCGERGFFYTKPT
+
+B사슬은 28 프롤린(Pro)과 29 라이신(Lys)의 순서를 맞바꿈. FVNQHLCGSHLVEALYLVCGERGFFYTKPT
 
 -아스파트-
+
 A사슬은 사람과 동일.  GIVEQCCTSICSLYQLENYCN
-B사슬은 28 프롤린을 아스파르트산(Asp)으로 바꿈.
-FVNQHLCGSHLVEALYLVCGERGFFYTDKT
+
+B사슬은 28 프롤린을 아스파르트산(Asp)으로 바꿈. FVNQHLCGSHLVEALYLVCGERGFFYTDKT
 
 -글라진-
+
 A사슬은 21 아스파라긴(Asn)을 글리신(Gly)으로 바꿈.  GIVEQCCTSICSLYQLENYCG
+
 B사슬은 끝에 아르기닌(Arg) 2개 추가.  FVNQHLCGSHLVEALYLVCGERGFFYTPKTRR
 
 3. FASTA 파일 만들기.
+
 형식: >로 시작하는 줄은 서열의 이름(이름_사슬), 그 아래 줄은 실제 아미노산 서열.
->서열ID
-아미노산 서열
------------------------------------------------------------------------------------------------------
+
+----------------------------------------------------------------------------------------------------------
 기존에 인슐린의 아미노산 서열 변화가 단백질의 기능에 미치는 영향과 의약품 개발의 연관성을 탐구하고자 했습니다. 
 그러나 이 과정에서 서열 변화가 의약품 개발로 이어지는 과정을 모두 담기에는 탐구 범위가 넓다는 문제가 있었습니다.
 
@@ -40,8 +52,8 @@ B사슬은 끝에 아르기닌(Arg) 2개 추가.  FVNQHLCGSHLVEALYLVCGERGFFYTPKT
 
 구체적으로 각 인슐린의 A chain과 B chain을 구분하여 서열을 정렬하고, 인간 인슐린과 다른 아미노산의 위치, 개수, 변이 유형을 분석할 계획입니다. 
 이를 통해 종간 인슐린과 치료용 인슐린 유사체에서 나타나는 서열 변화의 특징을 비교하고, 단백질의 1차 구조와 기능의 관계를 이해하고자 합니다.
-(최종적 주제: 당뇨병 치료에 활용되는 인슐린의 발전과 종류별 아미노산 서열 비교 
-- "과거 동물 유래 인슐린과 현재 사용되는 인간 인슐린 및 인슐린 유사체는 아미노산 서열에서 어떤 차이를 보이는가?")
+
+(최종적 주제: <당뇨병 치료에 활용되는 인슐린의 발전과 종류별 아미노산 서열 비교> "과거 동물 유래 인슐린과 현재 사용되는 인간 인슐린 및 인슐린 유사체는 아미노산 서열에서 어떤 차이를 보이는가?")
 
 그래서 사람, 돼지, 소의 인슐린 아미노산 서열은 Uniprot에서 A chain과 B chain 부분만 찾아 각각 정리하였고, 
 리스프로, 아스파트, 글라진은 DailyMed와 FDA에서 사람 인슐린의 어느 자리를 바꿨는지를 확인한 뒤, 사람 인슐린 서열에 그 변경을 직접 적용해 서열을 정리하였습니다.
