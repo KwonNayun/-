@@ -1,0 +1,11 @@
+name,position,human,other
+pig,B30,T,A
+cow,A8,T,A
+cow,A10,I,V
+cow,B30,T,A
+lispro,B28,P,K
+lispro,B29,K,P
+aspart,B28,P,D
+glargine,A21,N,G
+glargine,B30+,-,R
+glargine,B30+,-,R
